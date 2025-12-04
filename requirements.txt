@@ -1,1 +1,5 @@
-ECHO est  activado.
+fastapi
+uvicorn
+python-multipart
+pymongo
+python-dotenv
